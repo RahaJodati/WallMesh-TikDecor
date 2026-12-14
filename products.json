@@ -1,0 +1,194 @@
+[
+  {
+    "id": "mesh-25-white",
+    "name": "توری وال‌مش سفید ۲۵ سانتی‌متر",
+    "category": "mesh",
+    "image": "assets/images/9549.jpg",
+    "unit": "رول",
+    "specs": {
+      "عرض": "۲۵ سانتی‌متر",
+      "رنگ": "سفید"
+    },
+    "price": null,
+    "stock": null
+  },
+  {
+    "id": "mesh-33-white",
+    "name": "توری وال‌مش سفید ۳۳ سانتی‌متر",
+    "category": "mesh",
+    "image": "assets/images/9545.jpg",
+    "unit": "رول",
+    "specs": {
+      "عرض": "۳۳ سانتی‌متر",
+      "رنگ": "سفید"
+    },
+    "price": null,
+    "stock": null
+  },
+  {
+    "id": "mesh-50-white",
+    "name": "توری وال‌مش سفید ۵۰ سانتی‌متر",
+    "category": "mesh",
+    "image": "assets/images/9550.jpg",
+    "unit": "رول",
+    "specs": {
+      "عرض": "۵۰ سانتی‌متر",
+      "رنگ": "سفید"
+    },
+    "price": null,
+    "stock": null
+  },
+  {
+    "id": "mesh-25-red",
+    "name": "توری وال‌مش قرمز ۲۵ سانتی‌متر",
+    "category": "mesh",
+    "image": "assets/images/9551.jpg",
+    "unit": "رول",
+    "specs": {
+      "عرض": "۲۵ سانتی‌متر",
+      "رنگ": "قرمز"
+    },
+    "price": null,
+    "stock": null
+  },
+  {
+    "id": "mesh-fine",
+    "name": "توری فایبرگلاس چشمه ریز",
+    "category": "mesh",
+    "image": "assets/images/9543.jpg",
+    "unit": "رول",
+    "specs": {
+      "چشمه روی تصویر": "۲٫۸۵ × ۲٫۸۵ میلی‌متر",
+      "گرماژ روی تصویر": "۴۵ گرم بر متر مربع",
+      "ابعاد روی تصویر": "۱ × ۱۰۰ متر"
+    },
+    "price": null,
+    "stock": null
+  },
+  {
+    "id": "mesh-general",
+    "name": "توری فایبرگلاس سفید",
+    "category": "mesh",
+    "image": "assets/images/9569.jpg",
+    "unit": "رول",
+    "specs": {
+      "عرض و گرماژ": "نیازمند تأیید"
+    },
+    "price": null,
+    "stock": null
+  },
+  {
+    "id": "angle-50-70",
+    "name": "نبشی ساده ۵۰ × ۷۰",
+    "category": "angle",
+    "image": "assets/images/9553.jpg",
+    "unit": "عدد",
+    "specs": {
+      "بال‌ها": "۵۰ و ۷۰ میلی‌متر",
+      "ضخامت": "۲ میلی‌متر"
+    },
+    "price": null,
+    "stock": null
+  },
+  {
+    "id": "angle-60-90",
+    "name": "نبشی تقویت‌شده ۶۰ × ۹۰",
+    "category": "angle",
+    "image": "assets/images/9548.jpg",
+    "unit": "عدد",
+    "specs": {
+      "بال‌ها": "۶۰ و ۹۰ میلی‌متر",
+      "ضخامت": "۱٫۵ میلی‌متر"
+    },
+    "price": null,
+    "stock": null
+  },
+  {
+    "id": "strap-15",
+    "name": "تسمه فلزی ۱٫۵ میلی‌متری",
+    "category": "strap",
+    "image": "assets/images/9556.jpg",
+    "unit": "عدد",
+    "specs": {
+      "ابعاد": "۱۰۰ × ۶۰۰ میلی‌متر",
+      "ضخامت": "۱٫۵ میلی‌متر"
+    },
+    "price": null,
+    "stock": null
+  },
+  {
+    "id": "strap-20",
+    "name": "تسمه فلزی ۲ میلی‌متری",
+    "category": "strap",
+    "image": "assets/images/9559.jpg",
+    "unit": "عدد",
+    "specs": {
+      "ابعاد": "۱۰۰ × ۶۰۰ میلی‌متر",
+      "ضخامت": "۲ میلی‌متر"
+    },
+    "price": null,
+    "stock": null
+  },
+  {
+    "id": "pin-cartridge",
+    "name": "میخ و چاشنی اتصال",
+    "category": "fixing",
+    "image": "assets/images/9552.jpg",
+    "unit": "بسته",
+    "specs": {
+      "تعداد در بسته": "نیازمند تأیید"
+    },
+    "price": null,
+    "stock": null
+  },
+  {
+    "id": "pin-cap",
+    "name": "میخ اتصال واشردار با کلاهک",
+    "category": "fixing",
+    "image": "assets/images/9555.jpg",
+    "unit": "بسته",
+    "specs": {
+      "ابعاد و تعداد": "نیازمند تأیید"
+    },
+    "price": null,
+    "stock": null
+  },
+  {
+    "id": "screw-plug",
+    "name": "پیچ و رول‌پلاک",
+    "category": "fixing",
+    "image": "assets/images/9561.jpg",
+    "unit": "بسته",
+    "specs": {
+      "ابعاد و تعداد": "نیازمند تأیید"
+    },
+    "price": null,
+    "stock": null
+  },
+  {
+    "id": "epoxy",
+    "name": "چسب اپوکسی دوجزئی وال‌مش",
+    "category": "adhesive",
+    "image": "assets/images/9557.jpg",
+    "unit": "ست",
+    "specs": {
+      "نوع": "دوجزئی A و B",
+      "وزن": "نیازمند تأیید"
+    },
+    "price": null,
+    "stock": null
+  },
+  {
+    "id": "plaster",
+    "name": "پلاستر پایه گچی وال‌مش",
+    "category": "plaster",
+    "image": "assets/images/9546.jpg",
+    "unit": "کیسه",
+    "specs": {
+      "وزن اسمی روی بسته": "۳۰ کیلوگرم ± ۵٪",
+      "نوع": "پایه گچی"
+    },
+    "price": null,
+    "stock": null
+  }
+]
